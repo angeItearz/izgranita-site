@@ -1,0 +1,1728 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171815">
+  <title>Каталог 3D-моделей пам’ятників — izgranita</title>
+  <meta name="description" content="Повний каталог 3D-моделей пам’ятників і виробів з українського граніту від izgranita.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&amp;family=Manrope:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{
+--ink:#171815;
+--paper:#f7f5f0;
+--sand:#e8e2d7;
+--mist:#d7d0c4;
+--muted:#77736b;
+--gold:#b48b4f;
+--gold2:#d8b777;
+--line:rgba(23,24,21,.14);
+--white:#fff}
+*{
+box-sizing:border-box}
+html{
+scroll-behavior:smooth}
+body{
+margin:0;
+background:var(--paper);
+color:var(--ink);
+font:15px/1.65 Manrope,Arial,sans-serif}
+.catalog-page .hero,
+.catalog-page .proof,
+.catalog-page .process,
+.catalog-page .stone-section,
+.catalog-page .estimate,
+.catalog-page #map-section{display:none}
+.catalog-page #catalog{padding-top:90px}
+.catalog-page #catalog .intro{margin-bottom:38px}
+.catalog-page header nav a[aria-current="page"]{
+color:var(--ink);
+position:relative}
+.catalog-page header nav a[aria-current="page"]:after{
+content:'';
+position:absolute;
+left:0;
+right:0;
+bottom:-8px;
+height:1px;
+background:var(--gold)}
+.catalog-hero{
+position:relative;
+min-height:420px;
+display:grid;
+align-items:end;
+overflow:hidden;
+color:#f6f2e9;
+background:#171815 url('assets/izgranita-black-granite.webp') center/cover no-repeat}
+.catalog-hero:after{
+content:'';
+position:absolute;
+inset:0;
+background:linear-gradient(90deg,rgba(15,16,14,.97),rgba(15,16,14,.78) 58%,rgba(15,16,14,.45))}
+.catalog-hero .shell{
+position:relative;
+z-index:1;
+padding:74px 0 62px}
+.catalog-breadcrumb{
+display:flex;
+align-items:center;
+gap:9px;
+flex-wrap:wrap;
+font:10px 'DM Mono';
+letter-spacing:.08em;
+text-transform:uppercase;
+color:#bdb7aa}
+.catalog-breadcrumb a{color:var(--gold2)}
+.catalog-breadcrumb strong{color:#fff;font-weight:500}
+.catalog-hero h1{
+font-size:clamp(43px,6vw,70px);
+letter-spacing:-.035em;
+margin:22px 0 17px}
+.catalog-hero h1 em{color:var(--gold2);font-weight:600}
+.catalog-hero p{max-width:620px;color:#d0cabe;font-size:16px}
+.catalog-home-link{
+display:inline-flex;
+align-items:center;
+gap:9px;
+margin-top:28px;
+font-size:12px;
+font-weight:700;
+color:#fff;
+border-bottom:1px solid rgba(255,255,255,.45);
+padding-bottom:4px}
+.catalog-return{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:24px;
+margin-top:28px;
+padding:26px 28px;
+border:1px solid var(--line);
+background:#eee8dc}
+.catalog-return p{font-size:13px;color:var(--muted)}
+.catalog-return__actions{display:flex;gap:10px;flex-wrap:wrap}
+.catalog-return__actions .btn--line{color:var(--ink)}
+a{
+color:inherit;
+text-decoration:none}
+button,input,select{
+font:inherit}
+.shell{
+width:min(1180px,calc(100% - 48px));
+margin:auto}
+.eyebrow{
+display:flex;
+align-items:center;
+gap:10px;
+text-transform:uppercase;
+letter-spacing:.13em;
+font:11px/1 'DM Mono',monospace;
+color:var(--gold)}
+.eyebrow:before{
+content:'';
+width:26px;
+height:1px;
+background:currentColor}
+h1,h2,h3,p{
+margin:0}
+h1,h2,h3{
+font-family:'Playfair Display',Georgia,serif;
+line-height:1.08}
+.btn{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+min-height:50px;
+padding:0 20px;
+border:1px solid var(--gold);
+background:var(--gold);
+color:#fff;
+font-weight:700;
+cursor:pointer;
+transition:.2s}
+.btn:hover{
+background:#9b733d;
+transform:translateY(-1px)}
+.btn--line{
+background:transparent;
+color:inherit;
+border-color:currentColor}
+.btn--line:hover{
+background:rgba(255,255,255,.08)}
+
+    header{
+height:76px;
+display:flex;
+align-items:center;
+background:rgba(247,245,240,.92);
+backdrop-filter:blur(12px);
+position:sticky;
+top:0;
+z-index:20;
+border-bottom:1px solid var(--line)}
+.head{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px}
+.brand{
+display:flex;
+align-items:center;
+gap:10px;
+font:700 19px 'Playfair Display',serif}
+.brand svg{
+width:27px;
+height:32px}
+nav{
+display:flex;
+gap:26px;
+color:#595750;
+font-size:13px;
+font-weight:700}
+.head__contact{
+display:flex;
+align-items:center;
+gap:17px}
+.phone{
+font-weight:700;
+white-space:nowrap}
+.menu{
+display:none;
+border:0;
+background:transparent;
+font-size:24px;
+cursor:pointer}
+
+.hero{
+position:relative;
+min-height:680px;
+display:grid;
+align-items:end;
+overflow:hidden;
+background:#1b1b17 url('assets/izgranita-hero-workshop.webp') center right/cover no-repeat;
+color:#f6f2e9}
+.hero:after{
+content:'';
+position:absolute;
+inset:0;
+background:linear-gradient(90deg,rgba(18,19,16,.98) 0%,rgba(18,19,16,.86) 38%,rgba(18,19,16,.2) 72%),linear-gradient(0deg,rgba(18,19,16,.52),transparent 50%)}
+.hero .shell{
+position:relative;
+z-index:2;
+padding:110px 0 82px}
+.hero__copy{
+max-width:660px}
+.hero h1{
+font-size:clamp(43px,6vw,77px);
+letter-spacing:-.04em;
+margin:20px 0 25px}
+.hero h1 em{
+color:var(--gold2);
+font-weight:600}
+.hero p{
+max-width:530px;
+color:#ddd8cd;
+font-size:17px}
+.hero__actions{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-top:34px}
+.hero__notes{
+display:flex;
+gap:24px;
+flex-wrap:wrap;
+margin-top:50px;
+color:#d3ccc0;
+font-size:12px}
+.hero__notes span{
+display:flex;
+gap:8px;
+align-items:center}
+.hero__notes span:before{
+content:'✦';
+color:var(--gold)}
+.hero__art{
+position:absolute;
+z-index:1;
+right:max(3vw,30px);
+bottom:-45px;
+width:min(49vw,670px);
+height:670px}
+.art-glow{
+position:absolute;
+width:500px;
+height:500px;
+right:15%;
+top:10%;
+border-radius:50%;
+background:radial-gradient(circle,rgba(191,150,83,.28),transparent 66%);
+filter:blur(8px)}
+.monument{
+position:absolute;
+right:14%;
+bottom:58px;
+width:59%;
+height:78%;
+background:linear-gradient(115deg,#0c0d0c,#3b3c35 40%,#11120f 57%,#67675d);
+clip-path:polygon(12% 100%,3% 95%,11% 34%,24% 23%,26% 9%,40% 3%,61% 3%,75% 9%,77% 23%,90% 34%,98% 95%,88% 100%);
+box-shadow:20px 25px 35px #0009}
+.monument:before{
+content:'';
+position:absolute;
+inset:9px 17px 17px;
+background:linear-gradient(110deg,#1a1b19,#4e4f47 50%,#171816);
+clip-path:inherit;
+opacity:.8}
+.monument:after{
+content:'Граніт';
+position:absolute;
+top:39%;
+left:50%;
+transform:translateX(-50%);
+font:16px 'Playfair Display';
+letter-spacing:.22em;
+color:#d6c5a8;
+opacity:.52}
+.plinth{
+position:absolute;
+bottom:0;
+right:3%;
+width:82%;
+height:92px;
+background:linear-gradient(120deg,#11120f,#585850 45%,#1a1b18);
+clip-path:polygon(5% 25%,92% 0,100% 70%,95% 100%,0 100%)}
+
+    .proof{
+background:var(--ink);
+color:#f5f1e8}
+.proof__grid{
+display:grid;
+grid-template-columns:repeat(4,1fr)}
+.proof__item{
+padding:26px 26px 25px;
+border-left:1px solid #ffffff18}
+.proof__item:first-child{
+border-left:0}
+.proof strong{
+display:block;
+color:var(--gold2);
+font:600 29px 'Playfair Display'}
+.proof span{
+font-size:12px;
+color:#bcb7ac}
+
+    section{
+padding:110px 0}
+.intro{
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:70px;
+align-items:end;
+margin-bottom:44px}
+.intro h2{
+margin-top:18px;
+font-size:clamp(33px,4vw,53px);
+letter-spacing:-.03em}
+.intro p{
+color:var(--muted);
+max-width:430px}
+.tabs{
+display:flex;
+gap:9px;
+overflow:auto;
+border-bottom:1px solid var(--line);
+padding-bottom:14px}
+.tab{
+white-space:nowrap;
+border:0;
+border-radius:99px;
+background:transparent;
+padding:10px 14px;
+color:var(--muted);
+cursor:pointer}
+.tab.active{
+background:var(--ink);
+color:#fff}
+.subtabs{
+display:flex;
+gap:8px;
+flex-wrap:wrap;
+margin-top:17px}
+.subtab{
+border:1px solid var(--line);
+border-radius:99px;
+background:#fff;
+padding:8px 12px;
+font-size:12px;
+color:var(--muted);
+cursor:pointer;
+transition:.2s}
+.subtab:hover,.subtab.active{
+border-color:var(--gold);
+color:var(--ink);
+background:#f5efe5}
+.catalog-note{
+font-size:13px;
+color:var(--muted);
+margin:15px 0 0}
+.catalog-empty{
+display:none;
+grid-column:1/-1;
+padding:32px;
+border:1px dashed #cfc4b2;
+background:#fbf9f4;
+color:var(--muted)}
+.catalog-empty.show{display:block}
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+margin-top:28px}
+.product{
+background:#fff;
+border:1px solid var(--line);
+transition:.25s}
+.product:hover{
+transform:translateY(-5px);
+box-shadow:0 18px 38px #392b1712}
+.product.hidden{
+display:none}
+.product.mobile-collapsed{
+display:none!important}
+.product__visual{
+height:360px;
+display:grid;
+place-items:center;
+overflow:hidden;
+background:#f4f5f4}
+.product__visual svg{
+width:82%;
+height:87%;
+filter:drop-shadow(10px 17px 9px #423a2d44)}
+.product__visual img{
+width:100%;
+height:100%;
+object-fit:contain!important;
+transition:transform .45s ease}
+.product:hover .product__visual img{transform:scale(1.035)}
+.product__body{
+padding:19px}
+.product__meta{
+font:11px 'DM Mono';
+text-transform:uppercase;
+color:var(--muted);
+letter-spacing:.06em}
+.product h3{
+font-size:21px;
+margin:9px 0 20px}
+.product__bottom{
+display:flex;
+justify-content:space-between;
+align-items:end;
+border-top:1px solid var(--line);
+padding-top:13px}
+.price{
+font:700 20px 'Playfair Display'}
+.more{
+font-size:12px;
+font-weight:700;
+color:var(--gold)}
+.catalog-more{
+display:block;
+margin:22px auto 0;
+border:1px solid var(--ink);
+background:transparent;
+color:var(--ink);
+padding:13px 22px;
+font:700 12px 'Manrope';
+letter-spacing:.04em;
+cursor:pointer}
+.catalog-more[hidden]{display:none!important}
+.catalog-more:hover{background:var(--ink);color:#fff}
+.product-modal{
+position:fixed;
+inset:0;
+z-index:1000;
+display:none;
+place-items:center;
+padding:20px;
+background:rgba(11,12,10,.88)}
+.product-modal.open{display:grid}
+.product-modal__dialog{
+position:relative;
+width:min(760px,100%);
+max-height:92vh;
+overflow:auto;
+background:#fff;
+box-shadow:0 28px 80px #0008}
+.product-modal__image{
+display:block;
+width:100%;
+max-height:72vh;
+object-fit:contain;
+background:#eef3f5}
+.product-modal__copy{padding:18px 22px 22px}
+.product-modal__copy small{
+display:block;
+font:10px 'DM Mono';
+text-transform:uppercase;
+color:var(--muted);
+letter-spacing:.06em}
+.product-modal__copy h3{font-size:25px;margin:6px 0 0}
+.product-modal__close{
+position:absolute;
+top:10px;
+right:10px;
+z-index:2;
+width:42px;
+height:42px;
+border:0;
+border-radius:50%;
+background:rgba(255,255,255,.94);
+font-size:25px;
+line-height:1;
+cursor:pointer;
+box-shadow:0 5px 18px #0003}
+body.modal-open{overflow:hidden}
+.catalog-help{
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:18px;
+margin-top:28px}
+.catalog-help>div{
+padding:26px 28px;
+border:1px solid var(--line)}
+.catalog-help h3{
+font-size:25px;
+margin-bottom:8px}
+.catalog-help p{
+max-width:560px;
+color:var(--muted);
+font-size:13px}
+.catalog-help .help-dark{
+background:var(--ink);
+color:#f5f0e7;
+border-color:var(--ink)}
+.catalog-help .help-dark p{color:#c9c2b6}
+.catalog-help .btn{margin-top:18px}
+.stone-section{
+background:var(--paper)}
+.stone-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:16px;
+margin-top:38px;
+align-items:stretch}
+.stone-card{
+padding:0;
+text-align:left;
+border:1px solid var(--line);
+background:#fff;
+cursor:pointer;
+overflow:hidden;
+transition:.2s;
+align-self:stretch;
+display:flex;
+flex-direction:column}
+.stone-card:hover,.stone-card.active{
+border-color:var(--gold);
+box-shadow:0 12px 28px #392b1714;
+transform:translateY(-3px)}
+.stone-sample{
+height:150px;
+background:#ddd}
+.stone-sample img{
+width:100%;
+height:100%;
+display:block;
+object-fit:cover;
+transition:transform .45s ease}
+.stone-card:hover .stone-sample img{transform:scale(1.06)}
+.stone-copy{padding:16px 17px 18px;min-height:124px}
+.stone-copy strong{display:block;font:21px 'Playfair Display'}
+.stone-copy span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+
+.process{
+background:var(--sand)}
+.steps{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+margin-top:55px}
+.step{
+padding:0 24px;
+border-left:1px solid #9a90801f}
+.step:first-child{
+padding-left:0;
+border:0}
+.number{
+color:var(--gold);
+font:42px 'Playfair Display'}
+.step h3{
+font-size:22px;
+margin:11px 0}
+.step p{
+font-size:13px;
+color:var(--muted)}
+.quote{
+margin-top:85px;
+padding:33px 40px;
+background:linear-gradient(90deg,rgba(12,13,11,.94),rgba(12,13,11,.72)),url('assets/izgranita-black-granite.webp') center/cover;
+color:#e9e4da;
+display:grid;
+grid-template-columns:auto 1fr;
+gap:25px;
+align-items:center}
+.quote b{
+font:48px 'Playfair Display';
+color:var(--gold)}
+.quote p{
+font:18px 'Playfair Display';
+font-style:italic}
+.quote small{
+display:block;
+margin-top:8px;
+color:#aaa398;
+font:11px 'DM Mono'}
+
+    .estimate{
+background:#20211d;
+color:#f5f1e8}
+.estimate .intro p{
+color:#bcb7ac}
+.estimate__grid{
+display:grid;
+grid-template-columns:.83fr 1.17fr;
+gap:80px;
+align-items:center}
+.estimate__info{
+border-top:1px solid #ffffff20;
+padding-top:24px;
+color:#c8c2b6;
+font-size:14px}
+.estimate__form{
+background:var(--paper);
+color:var(--ink);
+padding:34px}
+.estimate__form h3{
+font-size:27px;
+margin-bottom:24px}
+.fields{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px}
+.field{
+margin-bottom:15px}
+.field.wide{
+grid-column:1/-1}
+.field label{
+display:block;
+font-size:11px;
+font-weight:700;
+letter-spacing:.07em;
+text-transform:uppercase;
+margin-bottom:7px;
+color:var(--muted)}
+.field input,.field select{
+width:100%;
+padding:13px;
+border:1px solid #cfc8bb;
+background:#fff;
+color:var(--ink);
+border-radius:0}
+.result{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin:9px 0 18px;
+padding:17px 0;
+border-top:1px solid var(--line)}
+.result span{
+font:11px 'DM Mono';
+color:var(--muted)}
+.result strong{
+font:27px 'Playfair Display';
+color:#795827}
+.status{
+min-height:20px;
+margin-top:10px;
+color:#496c4e;
+font-size:13px}
+.fine{
+font-size:11px;
+color:var(--muted);
+margin-top:12px}
+
+    footer{
+padding:62px 0 28px;
+background:#121310;
+color:#aaa499}
+.foot{
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+gap:30px}
+.foot h3{
+color:#f5f1e8;
+font-size:22px;
+margin-bottom:12px}
+.foot h4{
+color:#f5f1e8;
+font-size:12px;
+text-transform:uppercase;
+letter-spacing:.08em}
+.foot a,.foot p{
+display:block;
+margin:8px 0;
+font-size:13px}
+.copyright{
+border-top:1px solid #ffffff18;
+margin-top:42px;
+padding-top:19px;
+font-size:11px;
+display:flex;
+justify-content:space-between}
+.float{
+position:fixed;
+right:18px;
+bottom:18px;
+z-index:15;
+width:50px;
+height:50px;
+border-radius:50%;
+display:grid;
+place-items:center;
+background:#2b7052;
+color:white;
+box-shadow:0 9px 22px #0003;
+font-size:22px}
+
+    @media(max-width:850px){
+.shell{
+width:min(100% - 32px,1180px)}
+nav,.head__contact .phone{
+display:none}
+nav.open{
+display:flex;
+position:absolute;
+top:75px;
+left:16px;
+right:16px;
+padding:18px;
+background:var(--paper);
+box-shadow:0 16px 28px #0002;
+flex-direction:column;
+gap:14px}
+.menu{
+display:block}
+.head__contact{
+gap:6px}
+.hero{
+min-height:660px}
+.hero__art{
+opacity:.45;
+right:-70px}
+.hero:after{
+background:linear-gradient(90deg,rgba(18,19,16,.98),rgba(18,19,16,.72)),linear-gradient(0deg,rgba(18,19,16,.5),transparent)}
+.proof__grid,.steps{
+grid-template-columns:repeat(2,1fr)}
+.proof__item:nth-child(3){
+border-left:0}
+.intro,.estimate__grid{
+grid-template-columns:1fr;
+gap:25px}
+.products{
+grid-template-columns:1fr 1fr}
+.catalog-help{grid-template-columns:1fr}
+.stone-grid{
+grid-template-columns:1fr 1fr}
+.steps{
+gap:28px}
+.step{
+padding:0;
+border:0}
+.quote{
+margin-top:58px}
+.foot{
+grid-template-columns:1fr 1fr}
+.foot>div:first-child{
+grid-column:1/-1}
+}
+
+    @media(max-width:520px){
+header{
+height:66px}
+.brand{
+font-size:17px}
+.head__contact .btn{
+display:none}
+.catalog-hero{min-height:350px}
+.catalog-hero .shell{padding:54px 0 46px}
+.catalog-hero h1{font-size:42px;margin-top:18px}
+.catalog-hero p{font-size:14px}
+.catalog-home-link{margin-top:22px}
+.catalog-return{display:block;padding:22px}
+.catalog-return__actions{margin-top:18px}
+.catalog-return__actions .btn{width:100%}
+.hero{
+min-height:625px}
+.hero .shell{
+padding:85px 0 54px}
+.hero h1{
+font-size:43px}
+.hero p{
+font-size:15px}
+.hero__notes{
+margin-top:34px;
+gap:9px}
+.proof__item{
+padding:20px 12px}
+.proof strong{
+font-size:22px}
+.products{
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:10px}
+.product__body{padding:11px}
+.product__meta{font-size:8px;letter-spacing:.02em}
+.product h3{font-size:15px;margin:7px 0 11px;min-height:38px}
+.product__bottom{display:block;padding-top:9px}
+.product__bottom small{font-size:9px}
+.price{font-size:15px}
+.more{display:inline-block;margin-top:7px;font-size:10px}
+.catalog-more:not([hidden]){display:block}
+.catalog-help>div{padding:23px}
+.stone-grid{
+display:flex;
+gap:12px;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+scrollbar-width:none;
+margin-right:calc(50% - 50vw);
+padding-right:18px;
+padding-bottom:12px}
+.stone-grid::-webkit-scrollbar{display:none}
+.stone-card{
+flex:0 0 78%;
+scroll-snap-align:start}
+.stone-sample{height:145px}
+.stone-copy{min-height:108px;padding:14px 15px 16px}
+.stone-copy strong{font-size:19px}
+.product__visual{
+height:auto;
+aspect-ratio:1 / 1.04;
+background:#eef3f5;
+cursor:zoom-in}
+.product-modal{padding:10px}
+.product-modal__copy{padding:14px 16px 17px}
+.product-modal__copy h3{font-size:21px}
+section{
+padding:75px 0}
+.fields{
+grid-template-columns:1fr}
+.quote{
+padding:27px;
+grid-template-columns:1fr;
+gap:0}
+.foot{
+grid-template-columns:1fr}
+.copyright{
+display:block}
+.copyright span{
+display:block;
+margin-bottom:5px}
+}
+
+/* Compact full-catalog layout */
+.catalog-page .catalog-hero{
+min-height:0;
+display:block;
+color:var(--ink);
+background:var(--paper);
+border-bottom:1px solid var(--line)}
+.catalog-page .catalog-hero:after{display:none}
+.catalog-page .catalog-hero .shell{
+display:block;
+min-height:0;
+padding:17px 0 14px}
+.catalog-hero__content{
+display:block;
+padding:0}
+.catalog-page .catalog-breadcrumb{
+margin-bottom:7px;
+color:var(--muted)}
+.catalog-page .catalog-breadcrumb a{color:var(--gold)}
+.catalog-page .catalog-breadcrumb strong{color:var(--ink)}
+.catalog-heading__row{
+display:flex;
+align-items:flex-end;
+justify-content:space-between;
+gap:24px}
+.catalog-page .catalog-hero h1{
+font-size:clamp(27px,3vw,39px);
+margin:0;
+color:var(--ink)}
+.catalog-page .catalog-hero h1 br{display:none}
+.catalog-page .catalog-hero h1 em{margin-left:.12em;color:var(--gold)}
+.catalog-heading__count{
+white-space:nowrap;
+padding-bottom:4px;
+font:10px 'DM Mono';
+letter-spacing:.08em;
+text-transform:uppercase;
+color:var(--muted)}
+.catalog-heading__count strong{color:var(--gold);font-weight:500}
+.catalog-view-switch{
+display:flex;
+gap:5px;
+padding:4px;
+flex:0 0 auto;
+border:1px solid var(--line);
+background:#ece7dd}
+.catalog-view-switch a{
+padding:7px 11px;
+font-size:11px;
+font-weight:700;
+color:var(--muted)}
+.catalog-view-switch a.active{background:var(--ink);color:#fff}
+.catalog-page #catalog{padding:0 0 82px}
+.catalog-controls{
+position:sticky;
+top:76px;
+z-index:14;
+margin:0 -16px;
+padding:12px 16px 13px;
+border:1px solid var(--line);
+background:rgba(247,245,240,.96);
+backdrop-filter:blur(14px);
+box-shadow:0 10px 24px rgba(23,24,21,.06)}
+.catalog-controls__top{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:18px}
+.catalog-controls .tabs{flex:1;border-bottom:0;padding-bottom:0;min-width:0}
+.catalog-search{
+display:flex;
+align-items:center;
+gap:8px;
+width:min(300px,32vw);
+min-height:41px;
+padding:0 12px;
+border:1px solid var(--line);
+background:#fff}
+.catalog-search svg{width:16px;flex:0 0 auto;color:var(--muted)}
+.catalog-search input{
+width:100%;
+border:0;
+outline:0;
+background:transparent;
+font-size:12px;
+color:var(--ink)}
+.catalog-controls .subtabs{
+flex-wrap:nowrap;
+overflow-x:auto;
+scrollbar-width:none;
+padding-bottom:1px}
+.catalog-controls .subtabs::-webkit-scrollbar{display:none}
+.catalog-status{
+display:flex;
+align-items:flex-start;
+justify-content:space-between;
+gap:18px;
+margin-top:11px}
+.catalog-status .catalog-note{margin:0;max-width:780px}
+.catalog-count{
+white-space:nowrap;
+font:10px 'DM Mono';
+letter-spacing:.06em;
+text-transform:uppercase;
+color:var(--gold)}
+.catalog-page .products{margin-top:20px}
+.back-top{
+position:fixed;
+right:18px;
+bottom:80px;
+z-index:16;
+display:flex;
+align-items:center;
+gap:7px;
+min-height:42px;
+padding:0 13px;
+border:1px solid rgba(255,255,255,.2);
+background:var(--ink);
+color:#fff;
+font-size:11px;
+font-weight:700;
+box-shadow:0 10px 24px #0003;
+opacity:0;
+pointer-events:none;
+transform:translateY(8px);
+transition:.2s}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:850px){
+.catalog-controls{top:66px}
+.catalog-controls__top{align-items:stretch;flex-direction:column;gap:10px}
+.catalog-view-switch{align-self:flex-start}
+.catalog-search{width:100%}
+.catalog-status{align-items:center}
+}
+@media(max-width:520px){
+.catalog-page .catalog-hero .shell{padding:11px 0 9px}
+.catalog-page .catalog-breadcrumb{font-size:7px;margin-bottom:5px}
+.catalog-page .catalog-hero h1{font-size:24px;margin:0}
+.catalog-page .catalog-hero h1 em{display:inline;margin-left:.1em}
+.catalog-heading__count{font-size:8px;padding-bottom:2px}
+.catalog-page #catalog{padding:0 0 65px}
+.catalog-controls{margin:0 -9px;padding:9px 9px 10px}
+.catalog-view-switch{width:100%}
+.catalog-view-switch a{flex:1;text-align:center;font-size:9px;padding:7px 8px}
+.catalog-controls .tabs{gap:5px}
+.catalog-controls .tab{padding:8px 10px;font-size:11px}
+.catalog-controls .subtabs{margin-top:10px;gap:6px}
+.catalog-controls .subtab{flex:0 0 auto;font-size:10px;padding:7px 9px}
+.catalog-status .catalog-note{display:none}
+.catalog-count{font-size:9px}
+.catalog-page .products{margin-top:12px}
+.back-top span{display:none}
+.back-top{width:42px;padding:0;justify-content:center;border-radius:50%}
+}
+  </style>
+</head>
+<body class="catalog-page">
+<header>
+<div class="shell head">
+<a href="index.html#top" class="brand">
+<svg viewBox="0 0 32 38" fill="none" aria-label="izgranita">
+<path d="M4 33 8.7 7.3 16 3l7.3 4.3L28 33l-4.2 2H8.2L4 33Z" fill="#1b1b17" stroke="#b48b4f" stroke-width="1.35"/>
+<path d="M8.7 7.3 16 12l7.3-4.7M16 12v19M7.4 28.5h17.2" stroke="#b48b4f" stroke-width="1.1" opacity=".9"/>
+<circle cx="16" cy="18" r="1.65" fill="#d8b777"/>
+<path d="M16 22v5.5" stroke="#d8b777" stroke-width="1.7" stroke-linecap="round"/>
+</svg>izgranita</a>
+<nav>
+<a href="index.html#top">Головна</a>
+<a href="catalog.html" aria-current="page">Каталог</a>
+<a href="index.html#works">Наші роботи</a>
+<a href="index.html#estimate">Вартість</a>
+<a href="index.html#contacts">Контакти</a>
+</nav>
+<div class="head__contact">
+<a class="phone" href="tel:+380978885621">097 888 56 21</a>
+<a class="btn" href="index.html#estimate">Розрахувати</a>
+<button class="menu" aria-label="Відкрити меню" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+</div>
+</div>
+</header>
+<main id="top">
+<section class="catalog-hero" aria-labelledby="catalog-page-title">
+<div class="shell">
+<div class="catalog-hero__content">
+<div class="catalog-breadcrumb" aria-label="Навігація сторінкою">
+<a href="index.html#top">Головна</a>
+<span>→</span>
+<span>Каталог</span>
+<span>→</span>
+<strong id="catalog-breadcrumb-current">Пам’ятники</strong>
+</div>
+<div class="catalog-heading__row">
+<h1 id="catalog-page-title">Каталог <em>пам’ятників</em></h1>
+<div class="catalog-heading__count"><strong>121</strong> модель</div>
+</div>
+</div>
+</div>
+</section>
+<section class="hero">
+<div class="hero__art" aria-hidden="true" style="display:none">
+<div class="art-glow">
+</div>
+<div class="monument">
+</div>
+<div class="plinth">
+</div>
+</div>
+<div class="shell">
+<div class="hero__copy">
+<div class="eyebrow">Власне виробництво в Коростишеві · по всій Україні</div>
+<h1>Граніт, що зберігає <em>пам’ять і форму</em> на роки</h1>
+<p>Виготовляємо пам’ятники, меморіальні комплекси та вироби з натурального граніту. Допомагаємо від ескізу до професійного встановлення.</p>
+<div class="hero__actions">
+<a class="btn" href="index.html#estimate">Отримати розрахунок <span>→</span>
+</a>
+<a class="btn btn--line" href="catalog.html">Переглянути вироби</a>
+</div>
+<div class="hero__notes">
+<span>безкоштовний виїзд і замір</span>
+<span>17 років досвіду</span>
+<span>доставка по Україні</span>
+</div>
+</div>
+</div>
+</section>
+<div class="proof">
+<div class="shell proof__grid">
+<div class="proof__item">
+<strong>17 років</strong>
+<span>досвіду роботи з каменем</span>
+</div>
+<div class="proof__item">
+<strong>Власне</strong>
+<span>виробництво в Коростишеві</span>
+</div>
+<div class="proof__item">
+<strong>Договір</strong>
+<span>і фіксована домовленість</span>
+</div>
+<div class="proof__item">
+<strong>Розстрочка</strong>
+<span>за індивідуальною домовленістю</span>
+</div>
+</div>
+</div>
+<section id="catalog">
+<div class="shell">
+<div class="catalog-controls" id="catalog-controls">
+<div class="catalog-controls__top">
+<div class="catalog-view-switch" aria-label="Тип галереї">
+<a class="active" href="catalog.html">3D-моделі</a>
+<a href="index.html#works">Наші роботи</a>
+</div>
+<div class="tabs">
+<button class="tab active" data-kind="memorial">Пам’ятники</button>
+<button class="tab" data-kind="complex">Меморіальні комплекси</button>
+<button class="tab" data-kind="bench">Облаштування</button>
+<button class="tab" data-kind="other">Для дому</button>
+</div>
+<label class="catalog-search" for="catalog-search">
+<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+<input id="catalog-search" type="search" placeholder="Пошук за назвою або кодом" autocomplete="off">
+</label>
+</div>
+<div class="subtabs" id="subtabs" aria-label="Підкатегорії каталогу"></div>
+<div class="catalog-status">
+<p class="catalog-note" id="catalog-note">Оберіть підкатегорію, щоб переглянути моделі. Зображення в каталозі — 3D-візуалізації; форму, камінь і комплектацію узгодимо перед замовленням.</p>
+<div class="catalog-count" id="catalog-count" aria-live="polite">121 модель</div>
+</div>
+</div>
+<div class="products">
+<article class="product" data-kind="memorial" data-sub="single elite"><div class="product__visual"><img src="assets/catalog/singles/a01-floral-wave-thumb.webp" data-full="assets/catalog/singles/a01-floral-wave.webp" loading="lazy" decoding="async" alt="Пам’ятник Лілія"></div><div class="product__body"><div class="product__meta">одинарний · M-01</div><h3>«Лілія»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single elite"><div class="product__visual"><img src="assets/catalog/singles/a02-black-red-wave-thumb.webp" data-full="assets/catalog/singles/a02-black-red-wave.webp" loading="lazy" decoding="async" alt="Пам’ятник Гармонія"></div><div class="product__body"><div class="product__meta">одинарний · M-02</div><h3>«Гармонія»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single elite"><div class="product__visual"><img src="assets/catalog/singles/a03-drape-thumb.webp" data-full="assets/catalog/singles/a03-drape.webp" loading="lazy" decoding="async" alt="Пам’ятник Драпірування"></div><div class="product__body"><div class="product__meta">одинарний · M-03</div><h3>«Драпірування»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a04-classic-arch-thumb.webp" data-full="assets/catalog/singles/a04-classic-arch.webp" loading="lazy" decoding="async" alt="Пам’ятник Класика"></div><div class="product__body"><div class="product__meta">одинарний · M-04</div><h3>«Класика»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a05-gray-wave-thumb.webp" data-full="assets/catalog/singles/a05-gray-wave.webp" loading="lazy" decoding="async" alt="Пам’ятник Срібна хвиля"></div><div class="product__body"><div class="product__meta">одинарний · M-05</div><h3>«Срібна хвиля»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a06-peaked-border-thumb.webp" data-full="assets/catalog/singles/a06-peaked-border.webp" loading="lazy" decoding="async" alt="Пам’ятник Вершина"></div><div class="product__body"><div class="product__meta">одинарний · M-06</div><h3>«Вершина»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a07-oval-red-thumb.webp" data-full="assets/catalog/singles/a07-oval-red.webp" loading="lazy" decoding="async" alt="Пам’ятник Овал"></div><div class="product__body"><div class="product__meta">одинарний · M-07</div><h3>«Овал»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single elite"><div class="product__visual"><img src="assets/catalog/singles/a08-gray-accent-wave-thumb.webp" data-full="assets/catalog/singles/a08-gray-accent-wave.webp" loading="lazy" decoding="async" alt="Пам’ятник Світла лінія"></div><div class="product__body"><div class="product__meta">одинарний · M-08</div><h3>«Світла лінія»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a09-inset-arch-thumb.webp" data-full="assets/catalog/singles/a09-inset-arch.webp" loading="lazy" decoding="async" alt="Пам’ятник Арка"></div><div class="product__body"><div class="product__meta">одинарний · M-09</div><h3>«Арка»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single elite"><div class="product__visual"><img src="assets/catalog/singles/a10-asymmetric-side-thumb.webp" data-full="assets/catalog/singles/a10-asymmetric-side.webp" loading="lazy" decoding="async" alt="Пам’ятник Силует"></div><div class="product__body"><div class="product__meta">одинарний · M-10</div><h3>«Силует»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a11-simple-wave-thumb.webp" data-full="assets/catalog/singles/a11-simple-wave.webp" loading="lazy" decoding="async" alt="Пам’ятник Хвиля"></div><div class="product__body"><div class="product__meta">одинарний · M-11</div><h3>«Хвиля»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a12-arch-red-base-thumb.webp" data-full="assets/catalog/singles/a12-arch-red-base.webp" loading="lazy" decoding="async" alt="Пам’ятник Пам’ять"></div><div class="product__body"><div class="product__meta">одинарний · M-12</div><h3>«Пам’ять»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single elite"><div class="product__visual"><img src="assets/catalog/singles/a13-leaf-wave-thumb.webp" data-full="assets/catalog/singles/a13-leaf-wave.webp" loading="lazy" decoding="async" alt="Пам’ятник Листок"></div><div class="product__body"><div class="product__meta">одинарний · M-13</div><h3>«Листок»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single"><div class="product__visual"><img src="assets/catalog/singles/a14-medallion-thumb.webp" data-full="assets/catalog/singles/a14-medallion.webp" loading="lazy" decoding="async" alt="Пам’ятник Медальйон"></div><div class="product__body"><div class="product__meta">одинарний · M-14</div><h3>«Медальйон»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="single elite"><div class="product__visual"><img src="assets/catalog/singles/a15-combined-wave-thumb.webp" data-full="assets/catalog/singles/a15-combined-wave.webp" loading="lazy" decoding="async" alt="Пам’ятник Обрій"></div><div class="product__body"><div class="product__meta">одинарний · M-15</div><h3>«Обрій»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/01-economy-thumb.webp" data-full="assets/catalog/doubles-wide/01-economy.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Базовий дует"></div><div class="product__body"><div class="product__meta">подвійний · D-01</div><h3>«Базовий дует»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/02-classic-slabs-thumb.webp" data-full="assets/catalog/doubles-wide/02-classic-slabs.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Класична пара"></div><div class="product__body"><div class="product__meta">подвійний · D-02</div><h3>«Класична пара»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/03-wave-gravel-thumb.webp" data-full="assets/catalog/doubles-wide/03-wave-gravel.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Тиха хвиля"></div><div class="product__body"><div class="product__meta">подвійний · D-03</div><h3>«Тиха хвиля»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/04-wave-vase-thumb.webp" data-full="assets/catalog/doubles-wide/04-wave-vase.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Подвійна хвиля"></div><div class="product__body"><div class="product__meta">подвійний · D-04</div><h3>«Подвійна хвиля»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/05-pokostivsky-thumb.webp" data-full="assets/catalog/doubles-wide/05-pokostivsky.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Світлий контур"></div><div class="product__body"><div class="product__meta">подвійний · D-05</div><h3>«Світлий контур»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/06-black-red-thumb.webp" data-full="assets/catalog/doubles-wide/06-black-red.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Контраст"></div><div class="product__body"><div class="product__meta">подвійний · D-06</div><h3>«Контраст»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/07-leznikivsky-thumb.webp" data-full="assets/catalog/doubles-wide/07-leznikivsky.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Тепла арка"></div><div class="product__body"><div class="product__meta">подвійний · D-07</div><h3>«Тепла арка»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/08-book-thumb.webp" data-full="assets/catalog/doubles-wide/08-book.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Відкрита книга"></div><div class="product__body"><div class="product__meta">подвійний · D-08</div><h3>«Відкрита книга»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/09-double-slabs-thumb.webp" data-full="assets/catalog/doubles-wide/09-double-slabs.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Подвійна плита"></div><div class="product__body"><div class="product__meta">подвійний · D-09</div><h3>«Подвійна плита»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/10-gray-ribbon-thumb.webp" data-full="assets/catalog/doubles-wide/10-gray-ribbon.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Світла лінія"></div><div class="product__body"><div class="product__meta">подвійний · D-10</div><h3>«Світла лінія»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/11-labradorite-thumb.webp" data-full="assets/catalog/doubles-wide/11-labradorite.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Синій відблиск"></div><div class="product__body"><div class="product__meta">подвійний · D-11</div><h3>«Синій відблиск»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/12-arched-slab-thumb.webp" data-full="assets/catalog/doubles-wide/12-arched-slab.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Єдність"></div><div class="product__body"><div class="product__meta">подвійний · D-12</div><h3>«Єдність»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/13-scroll-gray-thumb.webp" data-full="assets/catalog/doubles-wide/13-scroll-gray.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Сувій"></div><div class="product__body"><div class="product__meta">подвійний · D-13</div><h3>«Сувій»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/14-red-twin-thumb.webp" data-full="assets/catalog/doubles-wide/14-red-twin.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Червоний дует"></div><div class="product__body"><div class="product__meta">подвійний · D-14</div><h3>«Червоний дует»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/15-arch-thumb.webp" data-full="assets/catalog/doubles-wide/15-arch.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Арка пам’яті"></div><div class="product__body"><div class="product__meta">подвійний · D-15</div><h3>«Арка пам’яті»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double"><div class="product__visual"><img src="assets/catalog/doubles-wide/16-red-book-thumb.webp" data-full="assets/catalog/doubles-wide/16-red-book.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Родинна книга"></div><div class="product__body"><div class="product__meta">подвійний · D-16</div><h3>«Родинна книга»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="double elite"><div class="product__visual"><img src="assets/catalog/doubles-wide/17-labradorite-elite-thumb.webp" data-full="assets/catalog/doubles-wide/17-labradorite-elite.webp" loading="lazy" decoding="async" alt="Подвійний пам’ятник Глибина"></div><div class="product__body"><div class="product__meta">подвійний · D-17</div><h3>«Глибина»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/01-trio-classic-thumb.webp" data-full="assets/catalog/family/01-trio-classic.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Родинна класика"></div><div class="product__body"><div class="product__meta">сімейний · F-01</div><h3>«Родинна класика»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/02-united-wave-thumb.webp" data-full="assets/catalog/family/02-united-wave.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Єдина хвиля"></div><div class="product__body"><div class="product__meta">сімейний · F-02</div><h3>«Єдина хвиля»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/06-trio-simple-thumb.webp" data-full="assets/catalog/family/06-trio-simple.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Три силуети"></div><div class="product__body"><div class="product__meta">сімейний · F-03</div><h3>«Три силуети»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/07-trio-wave-thumb.webp" data-full="assets/catalog/family/07-trio-wave.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Родинна хвиля"></div><div class="product__body"><div class="product__meta">сімейний · F-04</div><h3>«Родинна хвиля»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/04-family-book-thumb.webp" data-full="assets/catalog/family/04-family-book.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Книга поколінь"></div><div class="product__body"><div class="product__meta">сімейний · F-05</div><h3>«Книга поколінь»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/05-double-book-family-thumb.webp" data-full="assets/catalog/family/05-double-book-family.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Дві книги пам’яті"></div><div class="product__body"><div class="product__meta">сімейний · F-06</div><h3>«Дві книги пам’яті»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/03-four-steles-thumb.webp" data-full="assets/catalog/family/03-four-steles.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Чотири стели"></div><div class="product__body"><div class="product__meta">сімейний · F-07</div><h3>«Чотири стели»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/08-four-balance-thumb.webp" data-full="assets/catalog/family/08-four-balance.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Рівновага"></div><div class="product__body"><div class="product__meta">сімейний · F-08</div><h3>«Рівновага»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/09-four-combined-thumb.webp" data-full="assets/catalog/family/09-four-combined.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Поєднання"></div><div class="product__body"><div class="product__meta">сімейний · F-09</div><h3>«Поєднання»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family"><div class="product__visual"><img src="assets/catalog/family/10-four-light-premium-thumb.webp" data-full="assets/catalog/family/10-four-light-premium.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Світла композиція"></div><div class="product__body"><div class="product__meta">сімейний · F-10</div><h3>«Світла композиція»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family elite"><div class="product__visual"><img src="assets/catalog/family/11-five-stepped-thumb.webp" data-full="assets/catalog/family/11-five-stepped.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник П’ять поколінь"></div><div class="product__body"><div class="product__meta">сімейний · F-11</div><h3>«П’ять поколінь»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family elite"><div class="product__visual"><img src="assets/catalog/family/12-four-labradorite-elite-thumb.webp" data-full="assets/catalog/family/12-four-labradorite-elite.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Синя глибина"></div><div class="product__body"><div class="product__meta">сімейний · F-12</div><h3>«Синя глибина»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="family elite"><div class="product__visual"><img src="assets/catalog/family/13-five-grand-complex-thumb.webp" data-full="assets/catalog/family/13-five-grand-complex.webp" loading="lazy" decoding="async" alt="Сімейний пам’ятник Родинна спадщина"></div><div class="product__body"><div class="product__meta">сімейний · F-13</div><h3>«Родинна спадщина»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m01-cross-grass-thumb.webp" data-full="assets/catalog/military/m01-cross-grass.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Честь"></div><div class="product__body"><div class="product__meta">для військових · V-01</div><h3>«Честь»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m02-flag-columns-combined-thumb.webp" data-full="assets/catalog/military/m02-flag-columns-combined.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Сила"></div><div class="product__body"><div class="product__meta">для військових · V-02</div><h3>«Сила»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m03-shield-cross-grass-thumb.webp" data-full="assets/catalog/military/m03-shield-cross-grass.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Оберіг"></div><div class="product__body"><div class="product__meta">для військових · V-03</div><h3>«Оберіг»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m04-red-black-flag-gravel-thumb.webp" data-full="assets/catalog/military/m04-red-black-flag-gravel.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Прапор"></div><div class="product__body"><div class="product__meta">для військових · V-04</div><h3>«Прапор»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m05-gray-portal-grass-thumb.webp" data-full="assets/catalog/military/m05-gray-portal-grass.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Варта"></div><div class="product__body"><div class="product__meta">для військових · V-05</div><h3>«Варта»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m06-shield-wings-dark-gravel-thumb.webp" data-full="assets/catalog/military/m06-shield-wings-dark-gravel.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Щит"></div><div class="product__body"><div class="product__meta">для військових · V-06</div><h3>«Щит»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m07-labradorite-combined-thumb.webp" data-full="assets/catalog/military/m07-labradorite-combined.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Незламність"></div><div class="product__body"><div class="product__meta">для військових · V-07</div><h3>«Незламність»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m08-ukraine-map-grass-thumb.webp" data-full="assets/catalog/military/m08-ukraine-map-grass.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Україна"></div><div class="product__body"><div class="product__meta">для військових · V-08</div><h3>«Україна»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m09-cossack-cross-red-gravel-thumb.webp" data-full="assets/catalog/military/m09-cossack-cross-red-gravel.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Козацький хрест"></div><div class="product__body"><div class="product__meta">для військових · V-09</div><h3>«Козацький хрест»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military elite"><div class="product__visual"><img src="assets/catalog/military/m10-red-arch-two-flags-thumb.webp" data-full="assets/catalog/military/m10-red-arch-two-flags.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Свобода"></div><div class="product__body"><div class="product__meta">для військових · V-10</div><h3>«Свобода»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military"><div class="product__visual"><img src="assets/catalog/military/m11-soldier-engraving-vase-thumb.webp" data-full="assets/catalog/military/m11-soldier-engraving-vase.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Захисник"></div><div class="product__body"><div class="product__meta">для військових · V-11</div><h3>«Захисник»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military elite"><div class="product__visual"><img src="assets/catalog/military/m12-red-columns-full-slab-thumb.webp" data-full="assets/catalog/military/m12-red-columns-full-slab.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Гідність"></div><div class="product__body"><div class="product__meta">для військових · V-12</div><h3>«Гідність»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military elite"><div class="product__visual"><img src="assets/catalog/military/m13-labradorite-flag-gravel-thumb.webp" data-full="assets/catalog/military/m13-labradorite-flag-gravel.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Синя сталь"></div><div class="product__body"><div class="product__meta">для військових · V-13</div><h3>«Синя сталь»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military elite"><div class="product__visual"><img src="assets/catalog/military/m14-red-dome-two-lamps-thumb.webp" data-full="assets/catalog/military/m14-red-dome-two-lamps.webp" loading="lazy" decoding="async" alt="Пам’ятник для військового Вічна варта"></div><div class="product__body"><div class="product__meta">для військових · V-14</div><h3>«Вічна варта»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product" data-kind="memorial" data-sub="military elite"><div class="product__visual"><img src="assets/catalog/military/m15-marble-cross-flag-thumb.webp" data-full="assets/catalog/military/m15-marble-cross-flag.webp" loading="lazy" decoding="async" alt="Мармуровий пам’ятник для військового Світла пам’ять"></div><div class="product__body"><div class="product__meta">для військових · V-15</div><h3>«Світла пам’ять»</h3><div class="product__bottom"><div><small>ціна</small><div class="price">за запитом</div></div><a class="more" href="index.html#estimate">Дізнатись ціну →</a></div></div></article>
+<article class="product hidden" data-kind="complex" data-sub="full">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<path d="M18 161h214l-13-16H31z" fill="#35362f"/>
+<path d="M36 145h178l-8-12H44z" fill="#55564f"/>
+<path d="M49 133V59c0-26 18-43 48-43 16 0 24 8 28 18 5-10 13-18 29-18 30 0 48 17 48 43v74z" fill="#272925"/>
+<path d="M60 128V62c0-20 13-32 37-32m92 98V62c0-20-13-32-37-32" stroke="#9d9a8e" fill="none" opacity=".5"/>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">подвійні та сімейні</div>
+<h3>Меморіальні комплекси</h3>
+<div class="product__bottom">
+<div>
+<small>від</small>
+<div class="price">19 500 ₴</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<article class="product hidden" data-kind="bench" data-sub="furniture">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<path d="M42 96h166v20H42zM58 116h13v42H58zm121 0h13v42h-13zM30 80h190v13H30z" fill="#464740"/>
+<path d="M36 80h178" stroke="#b9a57e" opacity=".7"/>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">лавочка · граніт</div>
+<h3>«Проста»</h3>
+<div class="product__bottom">
+<div>
+<small>від</small>
+<div class="price">3 700 ₴</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<article class="product hidden" data-kind="bench" data-sub="furniture">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<path d="M30 145h190v12H30zM40 100h170v18H40zM58 118h14v27H58zm120 0h14v27h-14zM104 72h42v28h-42z" fill="#4b4c45"/>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">комплект · граніт</div>
+<h3>Лавочка + столик</h3>
+<div class="product__bottom">
+<div>
+<small>від</small>
+<div class="price">6 200 ₴</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<article class="product hidden" data-kind="other" data-sub="paving curbs">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<g fill="#62625a">
+<path d="M30 25h42v35H30zM76 25h42v35H76zM122 25h42v35h-42zM168 25h42v35h-42zM53 64h42v35H53zM99 64h42v35H99zM145 64h42v35h-42zM30 103h42v35H30zM76 103h42v35H76zM122 103h42v35h-42zM168 103h42v35h-42z"/>
+</g>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">колота · за м²</div>
+<h3>Бруківка та бордюри</h3>
+<div class="product__bottom">
+<div>
+<small>від</small>
+<div class="price">750 ₴</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<article class="product hidden" data-kind="bench" data-sub="accessories">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<path d="M70 150h110v14H70z" fill="#4b4c45"/>
+<rect x="90" y="60" width="70" height="90" fill="#5a5b53"/>
+<path d="M90 60 105 40h40l15 20z" fill="#3a3b35"/>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">деталі · за запитом</div>
+<h3>Вази, лампадки, хрести</h3>
+<div class="product__bottom">
+<div>
+<small>ціна</small>
+<div class="price">за запитом</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<article class="product hidden" data-kind="other" data-sub="countertops">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<rect x="35" y="95" width="180" height="14" fill="#4b4c45"/>
+<rect x="60" y="109" width="14" height="45" fill="#5a5b53"/>
+<rect x="176" y="109" width="14" height="45" fill="#5a5b53"/>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">стільниці · за розміром</div>
+<h3>Стільниці та підвіконня</h3>
+<div class="product__bottom">
+<div>
+<small>ціна</small>
+<div class="price">за запитом</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<article class="product hidden" data-kind="other" data-sub="windowsills">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<rect x="25" y="85" width="200" height="20" fill="#55564f"/>
+<rect x="25" y="105" width="200" height="8" fill="#3f403a"/>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">за погонним метром</div>
+<h3>Підвіконня гранітні</h3>
+<div class="product__bottom">
+<div>
+<small>ціна</small>
+<div class="price">за запитом</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<article class="product hidden" data-kind="other" data-sub="steps columns">
+<div class="product__visual">
+<svg viewBox="0 0 250 180">
+<path d="M20 150h50v-25h50v-25h50v-25h50v-15h10v90H20z" fill="#4e4f47"/>
+</svg>
+</div>
+<div class="product__body">
+<div class="product__meta">за погонним метром</div>
+<h3>Сходи, колони й балясини</h3>
+<div class="product__bottom">
+<div>
+<small>ціна</small>
+<div class="price">за запитом</div>
+</div>
+<a class="more" href="index.html#estimate">Дізнатись ціну →</a>
+</div>
+</div>
+</article>
+<div class="catalog-empty" id="catalog-empty">Фото моделей у цій підкатегорії зараз готуємо. Надішліть нам фото, ескіз або бажані розміри — підкажемо варіанти та прорахуємо вартість.</div>
+</div>
+<button class="catalog-more" id="catalog-more" type="button" hidden>Показати ще</button>
+<div class="catalog-help">
+<div>
+<div class="eyebrow">Не знайшли потрібну форму?</div>
+<h3>Надішліть фото або ескіз</h3>
+<p>Можемо виготовити виріб за вашим прикладом, адаптувати розмір, підібрати камінь і художнє оформлення.</p>
+<a class="btn" href="mailto:izgranitakiev@gmail.com?subject=%D0%95%D1%81%D0%BA%D1%96%D0%B7%20%D0%B4%D0%BB%D1%8F%20%D1%80%D0%BE%D0%B7%D1%80%D0%B0%D1%85%D1%83%D0%BD%D0%BA%D1%83">Надіслати ескіз →</a>
+</div>
+<div class="help-dark">
+<div class="eyebrow">Для індивідуальних проєктів</div>
+<h3>Можлива 3D-візуалізація</h3>
+<p>До виготовлення покажемо, як виглядатиме пам’ятник або повний меморіальний комплекс з обраним каменем і деталями.</p>
+<a class="btn btn--line" href="index.html#estimate">Обговорити проєкт →</a>
+</div>
+</div>
+<div class="catalog-return">
+<div>
+<div class="eyebrow">Завершили перегляд?</div>
+<p>Поверніться на головну або отримайте розрахунок за обраною моделлю.</p>
+</div>
+<div class="catalog-return__actions">
+<a class="btn btn--line" href="index.html#top">← На головну</a>
+<a class="btn" href="index.html#estimate">Отримати розрахунок →</a>
+</div>
+</div>
+</div>
+</section>
+<section class="process" id="process">
+<div class="shell">
+<div class="eyebrow">Процес без невідомого</div>
+<h2 style="font-size:clamp(33px,4vw,52px);
+margin-top:18px">Від першого дзвінка<br>до встановлення</h2>
+<div class="steps">
+<div class="step">
+<div class="number">01</div>
+<h3>Обговорюємо</h3>
+<p>Вислухаємо побажання, покажемо камінь та зорієнтуємо за бюджетом.</p>
+</div>
+<div class="step">
+<div class="number">02</div>
+<h3>Створюємо ескіз</h3>
+<p>Погоджуємо форму, розмір, портрет і кожну деталь до початку робіт.</p>
+</div>
+<div class="step">
+<div class="number">03</div>
+<h3>Виготовляємо</h3>
+<p>Ріжемо, поліруємо й наносимо гравіювання у власній майстерні.</p>
+</div>
+<div class="step">
+<div class="number">04</div>
+<h3>Встановлюємо</h3>
+<p>Доставляємо й монтуємо, залишаючи місце охайним.</p>
+</div>
+</div>
+<div class="quote">
+<b>“</b>
+<div>
+<p>Називаємо реальну ціну до старту робіт і фіксуємо її в договорі.</p>
+<small>ПРИНЦИП РОБОТИ IZGRANITA</small>
+</div>
+</div>
+</div>
+</section>
+<section class="stone-section" id="stones">
+<div class="shell">
+<div class="intro">
+<div>
+<div class="eyebrow">Оберіть свій камінь</div>
+<h2>Побачте характер граніту<br>до розрахунку вартості</h2>
+</div>
+<p>Працюємо з усіма видами українського граніту. Нижче — вісім популярних зразків: натисніть на камінь, і він підставиться в калькулятор. Відтінок природного каменю може трохи відрізнятися від фото.</p>
+</div>
+<div class="stone-grid">
+<button class="stone-card active" type="button" data-value="1"><div class="stone-sample"><img src="assets/granite/gabro.webp" loading="lazy" decoding="async" alt="Букинське габро"></div><div class="stone-copy"><strong>Букинське габро</strong><span>Глибокий чорний · класичний вибір</span></div></button>
+<button class="stone-card" type="button" data-value="1.15"><div class="stone-sample"><img src="assets/granite/pokostivskyi.webp" loading="lazy" decoding="async" alt="Покостівський граніт"></div><div class="stone-copy"><strong>Покостівський</strong><span>Світло-сірий · стриманий і світлий</span></div></button>
+<button class="stone-card" type="button" data-value="custom-lez"><div class="stone-sample"><img src="assets/granite/leznivskyi.webp" loading="lazy" decoding="async" alt="Лезниківський граніт"></div><div class="stone-copy"><strong>Лезниківський</strong><span>Червоно-коричневий · виразна фактура</span></div></button>
+<button class="stone-card" type="button" data-value="1.05"><div class="stone-sample"><img src="assets/granite/kapustynskyi.webp" loading="lazy" decoding="async" alt="Капустинський граніт"></div><div class="stone-copy"><strong>Капустинський</strong><span>Насичений червоний · крупне зерно</span></div></button>
+<button class="stone-card" type="button" data-value="custom-maslav"><div class="stone-sample"><img src="assets/granite/maslavskyi.webp" loading="lazy" decoding="async" alt="Маславський граніт"></div><div class="stone-copy"><strong>Маславський</strong><span>Оливково-зелений · рідкісний відтінок</span></div></button>
+<button class="stone-card" type="button" data-value="custom-mezh"><div class="stone-sample"><img src="assets/granite/mezhyritskyi.webp" loading="lazy" decoding="async" alt="Межиріцький граніт"></div><div class="stone-copy"><strong>Межиріцький</strong><span>Світлий бежево-рожевий</span></div></button>
+<button class="stone-card" type="button" data-value="custom-tok"><div class="stone-sample"><img src="assets/granite/tokivskyi.webp" loading="lazy" decoding="async" alt="Токівський граніт"></div><div class="stone-copy"><strong>Токівський</strong><span>Глибокий червоно-коричневий</span></div></button>
+<button class="stone-card" type="button" data-value="custom-osnyk"><div class="stone-sample"><img src="assets/granite/osnykivskyi.webp" loading="lazy" decoding="async" alt="Осниківський лабрадорит"></div><div class="stone-copy"><strong>Осниківський лабрадорит</strong><span>Темний камінь із синіми переливами</span></div></button>
+</div>
+</div>
+</section>
+<section class="estimate" id="estimate">
+<div class="shell estimate__grid">
+<div>
+<div class="eyebrow">Орієнтовний розрахунок</div>
+<h2 style="font-size:clamp(35px,4vw,55px);
+margin:18px 0">Дізнайтеся вартість за хвилину</h2>
+<p>Заповніть три параметри — покажемо стартову ціну. Після цього майстер зателефонує, щоб уточнити деталі.</p>
+<div class="estimate__info">Без нав’язливих дзвінків. Ваш номер потрібен лише для відповіді на вашу заявку.</div>
+</div>
+<div class="estimate__form">
+<h3>Ваш попередній розрахунок</h3>
+<form id="leadForm">
+<div class="fields">
+<div class="field">
+<label for="type">Виріб</label>
+<select id="type">
+<option value="9000">Одинарний пам’ятник</option>
+<option value="15500">Подвійний пам’ятник</option>
+<option value="3700">Лавочка</option>
+<option value="750">Бруківка (м²)</option>
+</select>
+</div>
+<div class="field">
+<label for="stone">Камінь</label>
+<select id="stone">
+<option value="1">Букинське габро</option>
+<option value="1.15">Покостівський граніт</option>
+<option value="custom-lez">Лезниківський граніт — уточнити</option>
+<option value="1.05">Капустинський граніт</option>
+<option value="custom-maslav">Маславський граніт — уточнити</option>
+<option value="custom-mezh">Межиріцький граніт — уточнити</option>
+<option value="custom-tok">Токівський граніт — уточнити</option>
+<option value="custom-osnyk">Осниківський лабрадорит — уточнити</option>
+<option value="custom-other">Інший український граніт — уточнити</option>
+</select>
+</div>
+<div class="field wide">
+<label for="phone">Ваш телефон</label>
+<input id="phone" type="tel" required placeholder="+380 __ ___ __ __" autocomplete="tel">
+</div>
+</div>
+<div class="result">
+<span>ОРІЄНТОВНА ЦІНА ВІД</span>
+<strong id="amount">9 000 ₴</strong>
+</div>
+<button class="btn" type="submit" style="width:100%">Надіслати заявку →</button>
+<div class="status" id="status" aria-live="polite">
+</div>
+<p class="fine">Натискаючи кнопку, ви погоджуєтесь на обробку даних для відповіді на заявку.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<section id="map-section" style="padding:90px 0 100px;background:var(--paper)">
+<div class="shell">
+<div class="eyebrow">Як нас знайти</div>
+<h2 style="font-size:clamp(28px,3.4vw,42px);margin:18px 0 24px">Магазин у Києві</h2>
+<p style="color:var(--muted);margin-bottom:24px">м. Київ, Петропавлівська площа, 11 · працюємо цілодобово</p>
+<div style="border:1px solid var(--line);overflow:hidden">
+<iframe
+src="https://www.google.com/maps?q=Петропавлівська+площа+11+Київ&output=embed"
+width="100%" height="360" style="border:0;display:block" loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+</div>
+</section>
+<footer id="contacts">
+<div class="shell">
+<div class="foot">
+<div>
+<h3>izgranita</h3>
+<p>Пам’ятники, меморіальні комплекси та вироби з натурального граніту.<br>Власне виробництво в Коростишеві.</p>
+</div>
+<div>
+<h4>Навігація</h4>
+<a href="catalog.html">Вироби</a>
+<a href="index.html#works">Наші роботи</a>
+<a href="index.html#process">Як працюємо</a>
+<a href="index.html#estimate">Розрахувати вартість</a>
+</div>
+<div>
+<h4>Контакти</h4>
+<a href="tel:+380978885621">097 888 56 21</a>
+<a href="mailto:izgranitakiev@gmail.com">izgranitakiev@gmail.com</a>
+<a href="https://maps.google.com/?q=Петропавлівська+площа+11+Київ" target="_blank" rel="noopener">Магазин: Київ, Петропавлівська площа, 11</a>
+<p>Виробництво: м. Коростишів</p>
+<p>Доставка по всій Україні</p>
+</div>
+</div>
+<div class="copyright">
+<span>© 2026 izgranita · ФОП</span>
+<span>Створено з повагою до пам’яті</span>
+</div>
+</div>
+</footer>
+<a class="float" href="tel:+380978885621" aria-label="Зателефонувати">☎</a>
+<a class="back-top" id="back-top" href="#top" aria-label="Повернутися нагору">↑ <span>Вгору</span></a>
+<div class="product-modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" aria-hidden="true">
+<div class="product-modal__dialog">
+<button class="product-modal__close" type="button" aria-label="Закрити">×</button>
+<img class="product-modal__image" src="" alt="">
+<div class="product-modal__copy">
+<small id="product-modal-meta"></small>
+<h3 id="product-modal-title"></h3>
+</div>
+</div>
+</div>
+<script src="assets/catalog/catalog-products.js"></script>
+<script>
+const tabs=document.querySelectorAll('.tab');
+const cards=document.querySelectorAll('.product');
+const subtabs=document.querySelector('#subtabs');
+const catalogNote=document.querySelector('#catalog-note');
+const catalogEmpty=document.querySelector('#catalog-empty');
+const catalogMore=document.querySelector('#catalog-more');
+const catalogBreadcrumbCurrent=document.querySelector('#catalog-breadcrumb-current');
+const catalogSearch=document.querySelector('#catalog-search');
+const catalogCount=document.querySelector('#catalog-count');
+const productGrid=document.querySelector('.products');
+[...productGrid.querySelectorAll('.product[data-kind="memorial"]')]
+  .sort((a,b)=>Number(a.dataset.order)-Number(b.dataset.order))
+  .forEach(card=>productGrid.append(card));
+const catalogGroups={
+  memorial:{note:'Каталог містить 3D-візуалізації форм. Точний камінь, розміри та комплектацію узгодимо перед замовленням.',items:[['all','Усі пам’ятники'],['single','Одинарні'],['double','Подвійні'],['family','Сімейні'],['military','Для військових'],['elite','Елітні'],['crosses','Гранітні хрести']]},
+  complex:{note:'Повне оформлення місця: пам’ятник, квітник, покриття, огорожа, стіл або лавочка — в одному проєкті.',items:[['all','Усі комплекси'],['full','Готові комплекси'],['custom','Індивідуальні проєкти']]},
+  bench:{note:'Огорожі, столи, лавочки, вази, лампадки та інші деталі для облаштування.',items:[['all','Усе облаштування'],['fences','Огорожі'],['furniture','Столи й лавочки'],['accessories','Вази й лампадки']]},
+  other:{note:'Гранітні вироби для подвір’я та дому: бруківка, бордюри, сходи, стільниці, підвіконня, колони й балясини.',items:[['all','Усі вироби'],['paving','Бруківка'],['curbs','Бордюри'],['steps','Сходи'],['countertops','Стільниці'],['windowsills','Підвіконня'],['columns','Колони й балясини']]}
+};
+const catalogKindLabels={
+  memorial:'Пам’ятники',
+  complex:'Меморіальні комплекси',
+  bench:'Облаштування',
+  other:'Для дому'
+};
+const catalogQuery=new URLSearchParams(window.location.search);
+const requestedKind=catalogQuery.get('kind');
+const requestedSub=catalogQuery.get('category');
+let activeKind=catalogGroups[requestedKind]?requestedKind:'memorial';
+let activeSub=catalogGroups[activeKind].items.some(([id])=>id===requestedSub)?requestedSub:'all';
+let visibleLimit=12;
+let searchQuery='';
+function applyCatalogLimit(){
+  cards.forEach(card=>card.classList.remove('mobile-collapsed'));
+  const visibleCards=[...cards].filter(card=>!card.classList.contains('hidden'));
+  visibleCards.slice(visibleLimit).forEach(card=>card.classList.add('mobile-collapsed'));
+  const remaining=Math.max(0,visibleCards.length-visibleLimit);
+  catalogMore.hidden=remaining===0;
+  catalogMore.textContent=remaining?`Показати ще (${Math.min(12,remaining)})`:'Показати ще';
+}
+function syncCatalogUrl(){
+  const url=new URL(window.location.href);
+  url.searchParams.set('kind',activeKind);
+  url.searchParams.set('category',activeSub);
+  history.replaceState(null,'',url);
+}
+function filterCatalog(){
+  let visible=0;
+  cards.forEach(card=>{
+    const matchesKind=card.dataset.kind===activeKind;
+    const matchesSub=activeSub==='all'||card.dataset.sub.split(' ').includes(activeSub);
+    const matchesSearch=!searchQuery||card.textContent.toLocaleLowerCase('uk').includes(searchQuery);
+    const show=matchesKind&&matchesSub&&matchesSearch;
+    card.classList.toggle('hidden',!show);
+    if(show)visible++;
+  });
+  catalogEmpty.classList.toggle('show',visible===0);
+  catalogCount.textContent=`Знайдено: ${visible} моделей`;
+  applyCatalogLimit();
+}
+function renderSubtabs(){
+  const group=catalogGroups[activeKind];
+  subtabs.innerHTML=group.items.map(([id,label])=>`<button class="subtab ${id===activeSub?'active':''}" data-sub="${id}">${label}</button>`).join('');
+  catalogNote.textContent=group.note;
+  const selectedItem=group.items.find(([id])=>id===activeSub);
+  const currentLabel=activeSub==='all'?catalogKindLabels[activeKind]:(selectedItem?.[1]||catalogKindLabels[activeKind]);
+  catalogBreadcrumbCurrent.textContent=currentLabel;
+  document.title=`${currentLabel} — каталог izgranita`;
+  subtabs.querySelectorAll('.subtab').forEach(button=>button.addEventListener('click',()=>{
+    activeSub=button.dataset.sub;
+    visibleLimit=12;
+    renderSubtabs();
+    filterCatalog();
+    syncCatalogUrl();
+  }));
+}
+tabs.forEach(tab=>tab.addEventListener('click',()=>{
+  tabs.forEach(item=>item.classList.remove('active'));
+  tab.classList.add('active');
+  activeKind=tab.dataset.kind;
+  activeSub='all';
+  searchQuery='';
+  catalogSearch.value='';
+  visibleLimit=12;
+  renderSubtabs();
+  filterCatalog();
+  syncCatalogUrl();
+}));
+catalogSearch.addEventListener('input',()=>{
+  searchQuery=catalogSearch.value.trim().toLocaleLowerCase('uk');
+  visibleLimit=12;
+  filterCatalog();
+});
+catalogMore.addEventListener('click',()=>{
+  visibleLimit+=12;
+  applyCatalogLimit();
+});
+tabs.forEach(tab=>tab.classList.toggle('active',tab.dataset.kind===activeKind));
+renderSubtabs();
+filterCatalog();
+
+const backTop=document.querySelector('#back-top');
+const syncBackTop=()=>backTop.classList.toggle('show',window.scrollY>700);
+window.addEventListener('scroll',syncBackTop,{passive:true});
+syncBackTop();
+
+const productModal=document.querySelector('#product-modal');
+const productModalImage=productModal.querySelector('.product-modal__image');
+const productModalTitle=document.querySelector('#product-modal-title');
+const productModalMeta=document.querySelector('#product-modal-meta');
+const productModalClose=productModal.querySelector('.product-modal__close');
+let modalReturnFocus=null;
+function closeProductModal(){
+  productModal.classList.remove('open');
+  productModal.setAttribute('aria-hidden','true');
+  document.body.classList.remove('modal-open');
+  productModalImage.src='';
+  if(modalReturnFocus)modalReturnFocus.focus();
+}
+document.querySelectorAll('.product__visual img').forEach(image=>{
+  const visual=image.closest('.product__visual');
+  visual.tabIndex=0;
+  visual.setAttribute('role','button');
+  visual.setAttribute('aria-label','Збільшити фото');
+  const openModal=()=>{
+    const card=image.closest('.product');
+    modalReturnFocus=visual;
+    productModalImage.src=image.dataset.full||image.currentSrc||image.src;
+    productModalImage.alt=image.alt;
+    productModalTitle.textContent=card.querySelector('h3').textContent;
+    productModalMeta.textContent=card.querySelector('.product__meta').textContent;
+    productModal.classList.add('open');
+    productModal.setAttribute('aria-hidden','false');
+    document.body.classList.add('modal-open');
+    productModalClose.focus();
+  };
+  visual.addEventListener('click',openModal);
+  visual.addEventListener('keydown',event=>{
+    if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal();}
+  });
+});
+productModalClose.addEventListener('click',closeProductModal);
+productModal.addEventListener('click',event=>{if(event.target===productModal)closeProductModal();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&productModal.classList.contains('open'))closeProductModal();});
+const type=document.querySelector('#type'),stone=document.querySelector('#stone'),amount=document.querySelector('#amount');
+function price(){
+if(stone.value.startsWith('custom')){
+amount.textContent='Уточнимо після вибору';
+return null;
+}
+const n=Math.round(+type.value*+stone.value/100)*100;
+amount.textContent=n.toLocaleString('uk-UA')+' ₴';
+return n}
+type.onchange=stone.onchange=price;
+
+document.querySelectorAll('.stone-card').forEach(card=>card.addEventListener('click',()=>{
+document.querySelectorAll('.stone-card').forEach(item=>item.classList.remove('active'));
+card.classList.add('active');
+stone.value=card.dataset.value;
+price();
+document.querySelector('#estimate').scrollIntoView({behavior:'smooth',block:'start'});
+}));
+
+// ====== НАЛАШТУВАННЯ TELEGRAM ======
+// 1. Створіть бота через @BotFather в Telegram -> отримаєте BOT_TOKEN
+// 2. Дізнайтесь свій CHAT_ID через @userinfobot (напишіть йому /start)
+// 3. Вставте обидва значення нижче
+const BOT_TOKEN = "ВАШ_BOT_TOKEN";
+const CHAT_ID = "ВАШ_CHAT_ID";
+
+document.querySelector('#leadForm').onsubmit=async function(e){
+e.preventDefault();
+const statusEl=document.querySelector('#status');
+const btn=e.currentTarget.querySelector('button[type=submit]');
+const productLabel=type.options[type.selectedIndex].text;
+const stoneLabel=stone.options[stone.selectedIndex].text;
+const phoneVal=document.querySelector('#phone').value;
+const n=price();
+
+const text=`Нова заявка з сайту:%0A`
++`Виріб: ${productLabel}%0A`
++`Камінь: ${stoneLabel}%0A`
++`Орієнтовна ціна: ${n} грн%0A`
++`Телефон клієнта: ${phoneVal}`;
+
+btn.disabled=true;
+const oldLabel=btn.textContent;
+btn.textContent='Надсилаємо...';
+statusEl.style.color='';
+
+try{
+const url=`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${text}`;
+const res=await fetch(url);
+if(!res.ok) throw new Error('Telegram API error');
+statusEl.textContent='Дякуємо! Заявку надіслано, ми зателефонуємо найближчим часом.';
+statusEl.style.color='#496c4e';
+e.currentTarget.reset();
+price();
+}catch(err){
+statusEl.textContent='Не вдалося надіслати заявку. Зателефонуйте нам напряму: +380 97 888 56 21';
+statusEl.style.color='#a33';
+}finally{
+btn.disabled=false;
+btn.textContent=oldLabel;
+}
+};
+</script>
+</body>
+</html>
